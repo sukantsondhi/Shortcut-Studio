@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-09T14:29:30.700Z",
+  "generatedAt": "2026-11-16T14:05:51.150Z",
   "locale": "en-us",
   "stats": {
     "appCount": 6,
@@ -10872,7 +10872,7 @@
                     },
                     {
                       "action": "Go to the calendar.",
-                      "keys": "Ctrl+Shift+2"
+                      "keys": "Ctrl+Alt+2"
                     },
                     {
                       "action": "Select the Reply All option.",
@@ -11043,7 +11043,7 @@
                   "shortcuts": [
                     {
                       "action": "Go to the calendar.",
-                      "keys": "Ctrl+Shift+2"
+                      "keys": "Ctrl+Alt+2"
                     },
                     {
                       "action": "Open the selected item.",
@@ -11117,19 +11117,19 @@
                   "shortcuts": [
                     {
                       "action": "Go to Mail.",
-                      "keys": "Ctrl+Shift+1"
+                      "keys": "Ctrl+Alt+1"
                     },
                     {
                       "action": "Go to Calendar.",
-                      "keys": "Ctrl+Shift+2"
+                      "keys": "Ctrl+Alt+2"
                     },
                     {
                       "action": "Go to Copilot.",
-                      "keys": "Ctrl+Shift+3"
+                      "keys": "Ctrl+Alt+3"
                     },
                     {
                       "action": "Go to People.",
-                      "keys": "Ctrl+Shift+4"
+                      "keys": "Ctrl+Alt+4"
                     },
                     {
                       "action": "Create a contact.",
